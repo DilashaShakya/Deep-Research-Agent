@@ -6,7 +6,9 @@ You type a topic. The app plans a few searches, reads the results, writes a repo
 
 ## Demo
 
-Watch the demo video: [deep-research-demo.mp4](https://github.com/DilashaShakya/Deep-Research-Agent/raw/main/demo/deep-research-demo.mp4)
+Watch the demo below.
+
+https://github.com/user-attachments/assets/fea82d2b-c7ad-4681-b292-ea6fe018c9a2
 
 ## How it works
 
