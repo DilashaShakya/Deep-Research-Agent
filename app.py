@@ -1,3 +1,5 @@
+import os
+
 import gradio as gr
 from dotenv import load_dotenv
 from research_manager import ResearchManager
@@ -37,4 +39,11 @@ with gr.Blocks(title="Deep Research") as ui:
 
 
 if __name__ == "__main__":
-    ui.launch(css=CSS, js=JS, head=HEAD, server_port=7860)
+    port = int(os.environ.get("PORT", 7860))
+    ui.launch(
+        css=CSS,
+        js=JS,
+        head=HEAD,
+        server_name="0.0.0.0",
+        server_port=port,
+    )
