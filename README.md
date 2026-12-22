@@ -8,7 +8,7 @@ You type a topic. The app plans a few searches, reads the results, writes a repo
 
 Watch the demo below.
 
-https://github.com/user-attachments/assets/d163979a-22dc-407a-9397-d193bf316cfa
+https://github.com/user-attachments/assets/04dbfbb1-7919-4aa2-8293-419f6d9cd606
 
 ## How it works
 
