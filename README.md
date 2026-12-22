@@ -6,7 +6,7 @@ You type a topic. The app plans a few searches, reads the results, writes a repo
 
 ## Demo
 
-A demo will be added here.
+Watch the demo video: [deep-research-demo.mp4](demo/deep-research-demo.mp4)
 
 ## How it works
 
