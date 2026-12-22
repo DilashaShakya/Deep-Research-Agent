@@ -16,7 +16,7 @@ A demo will be added here.
 4. It writes a full report from those summaries.
 5. It emails the report, then shows the report on the page.
 
-While it runs, the page shows short status updates.
+While it runs, the page shows short status updates. The example questions hide after you start.
 
 ## Setup
 

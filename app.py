@@ -29,13 +29,27 @@ with gr.Blocks(title="Deep Research") as ui:
         )
         run_button = gr.Button("Investigate", variant="primary", elem_id="dr-run", scale=0)
 
-    gr.HTML('<div class="dr-examples-label">Try one</div>')
-    gr.Examples(examples=EXAMPLES, inputs=query_textbox, elem_id="dr-examples")
+    with gr.Column(elem_id="dr-examples-panel") as examples_panel:
+        gr.HTML('<div class="dr-examples-label">Try one</div>')
+        gr.Examples(examples=EXAMPLES, inputs=query_textbox, elem_id="dr-examples")
 
-    report = gr.Markdown(elem_id="dr-report")
+    report = gr.Markdown(elem_id="dr-report", visible=False)
 
-    run_button.click(run, inputs=query_textbox, outputs=report)
-    query_textbox.submit(run, inputs=query_textbox, outputs=report)
+    def begin_investigation(query: str):
+        if not (query or "").strip():
+            return gr.update(), gr.update()
+        return gr.update(visible=False), gr.update(visible=True)
+
+    run_button.click(
+        begin_investigation,
+        inputs=query_textbox,
+        outputs=[examples_panel, report],
+    ).then(run, inputs=query_textbox, outputs=report)
+    query_textbox.submit(
+        begin_investigation,
+        inputs=query_textbox,
+        outputs=[examples_panel, report],
+    ).then(run, inputs=query_textbox, outputs=report)
 
 
 if __name__ == "__main__":
